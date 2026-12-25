@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-24 16:55:19 UTC",
-  "last_updated_iso": "2026-12-24T16:55:19.374123",
+  "last_updated": "2026-12-25 16:56:58 UTC",
+  "last_updated_iso": "2026-12-25T16:56:58.715196",
   "indices": {
     "NIFTY_50": {
       "symbol": "^NSEI",
       "price": 25280.4,
-      "previous_close": 25562.6,
-      "change": -282.2,
-      "change_percent": -1.1,
+      "previous_close": 25526.0,
+      "change": -245.6,
+      "change_percent": -0.96,
       "day_high": 25496.25,
       "day_low": 25253.0,
       "timestamp": 1798107068,
@@ -15,13 +15,13 @@
     },
     "DOW_JONES": {
       "symbol": "^DJI",
-      "price": 50485.72,
-      "previous_close": 50106.46,
-      "change": 379.26,
-      "change_percent": 0.76,
-      "day_high": 50544.08,
+      "price": 50539.15,
+      "previous_close": 50106.5,
+      "change": 432.65,
+      "change_percent": 0.86,
+      "day_high": 50554.51,
       "day_low": 50223.47,
-      "timestamp": 1798131285,
+      "timestamp": 1798138251,
       "name": "DOW JONES"
     }
   },
@@ -74,7 +74,7 @@
         377.2,
         348.05,
         367.75,
-        360.5,
+        363.65,
         363.65
       ],
       "quarterly_profits": [
@@ -361,7 +361,7 @@
         249.5,
         242.24,
         231.87,
-        216.84,
+        219.01,
         219.01
       ],
       "quarterly_profits": [
@@ -648,7 +648,7 @@
         412.6,
         335.5,
         393.3,
-        404.15,
+        409.75,
         409.75
       ],
       "quarterly_profits": [
@@ -935,7 +935,7 @@
         10500.0,
         10351.0,
         9753.0,
-        9595.0,
+        9601.0,
         9601.0
       ],
       "quarterly_profits": [
@@ -1216,7 +1216,7 @@
         308.9,
         293.9,
         213.15,
-        190.4,
+        186.9,
         186.9
       ],
       "quarterly_profits": [
@@ -1477,7 +1477,7 @@
         403.6,
         373.0,
         302.45,
-        307.55
+        292.2
       ],
       "quarterly_profits": [
         {
@@ -1763,7 +1763,7 @@
         320.35,
         291.0,
         209.25,
-        298.8,
+        283.9,
         283.9
       ],
       "quarterly_profits": [
